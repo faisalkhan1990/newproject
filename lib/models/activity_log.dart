@@ -7,7 +7,7 @@ class ActivityLog {
   final String action; // 'completed', 'uncompleted', 'created', 'deleted'
   final String performedBy; // 'parent' or 'child'
   final DateTime timestamp;
-
+  
   ActivityLog({
     required this.id,
     required this.taskId,
